@@ -33,7 +33,7 @@
     "url": "git+https://github.com/eulier1/tweet-reader.git"
   },
   "dependencies": {
-    "commander": "^12.1.0"
+    "commander": "^15.1.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",

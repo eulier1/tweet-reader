@@ -1,0 +1,7 @@
+# Local Worker secrets. Copy to .dev.vars. Wrangler loads that file and it is gitignored.
+API_TOKEN=change-me
+X_BEARER_TOKEN=
+X_ACCESS_TOKEN=
+X_REFRESH_TOKEN=
+X_CLIENT_ID=
+X_CLIENT_SECRET=

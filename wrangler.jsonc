@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tweet-reader",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-05",
+  "observability": {
+    "enabled": true
+  }
+  // Optional token store. Refresh tokens rotate, so bind KV before relying on refresh:
+  //   npx wrangler kv namespace create TOKENS
+  // "kv_namespaces": [{ "binding": "TOKENS", "id": "<namespace id>" }]
+}
